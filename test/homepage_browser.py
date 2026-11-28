@@ -78,6 +78,12 @@ class HomepageTest(unittest.TestCase):
         self.assertGreaterEqual(state['lead'], 34)
         self.assertLessEqual(state['scroll'], 2560)
 
+    def test_mobile_scene_hides_outgoing_caption_before_new_one_fades_in(self):
+        self.load(width=390)
+        state = self.value('(() => {const scene=document.querySelector(".scene"), old=document.querySelector(".scene .lines li"); old.classList.add("off"); const duration=getComputedStyle(old).transitionDuration.split(",")[0].trim(); return {duration,width:document.documentElement.scrollWidth,viewport:innerWidth};})()')
+        self.assertEqual(state['duration'], '0s', state)
+        self.assertEqual(state['width'], 390, state)
+
     def test_wide_push_timestamps_stay_inside_work_rule(self):
         self.load(width=2560)
         time.sleep(.7)
