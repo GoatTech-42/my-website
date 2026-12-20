@@ -4,7 +4,7 @@ export const arrow = '<svg xmlns="http://www.w3.org/2000/svg" width="18" height=
 const denied = new Set(['meshac', 'unhinted']);
 // Luke approved these two listings, including an unstarted pack and an archived project.
 const included = new Set(['goated-world-gen', 'nebula-v2']);
-const housekeeping = new Set(['goattech-42', 'my-website', 'zkv-vibecode-27']);
+const housekeeping = new Set(['goattech-42', 'my-website', 'zkv-vibecode-27', 'headlessmc-lan-dashboard']);
 const featured = new Set(['aqua','goattech-forge','tally','goattech-launcher']);
 export function selectProjects(repos) {
   return repos.filter(r => {
