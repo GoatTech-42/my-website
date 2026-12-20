@@ -1,17 +1,125 @@
 {
-  "checked_at": "2026-11-25T16:09:22.768Z",
+  "checked_at": "2026-12-20T08:01:55.524Z",
   "projects": [
+    {
+      "name": "DataStorageV2",
+      "full_name": "GoatTech-42/DataStorageV2",
+      "html_url": "https://github.com/GoatTech-42/DataStorageV2",
+      "description": "Static data storage for Polyfrost projects",
+      "language": "JavaScript",
+      "pushed_at": "2026-12-20T07:18:01Z",
+      "private": false,
+      "archived": false,
+      "size": 40017,
+      "fork": true
+    },
+    {
+      "name": "freefall",
+      "full_name": "GoatTech-42/freefall",
+      "html_url": "https://github.com/GoatTech-42/freefall",
+      "description": "fork for dev",
+      "language": null,
+      "pushed_at": "2026-12-20T03:22:33Z",
+      "private": false,
+      "archived": false,
+      "size": 14687,
+      "fork": true
+    },
+    {
+      "name": "rustyrgb",
+      "full_name": "GoatTech-42/rustyrgb",
+      "html_url": "https://github.com/GoatTech-42/rustyrgb",
+      "description": "rgb app in rust",
+      "language": "TypeScript",
+      "pushed_at": "2026-12-20T02:30:25Z",
+      "private": false,
+      "archived": false,
+      "size": 452,
+      "fork": false
+    },
     {
       "name": "lichii",
       "full_name": "GoatTech-42/lichii",
       "html_url": "https://github.com/GoatTech-42/lichii",
       "description": "just my personal build for testing and making prs",
       "language": "C++",
-      "pushed_at": "2026-11-24T23:17:55Z",
+      "pushed_at": "2026-12-18T22:33:20Z",
       "private": false,
       "archived": false,
-      "size": 193089,
+      "size": 207593,
       "fork": true
+    },
+    {
+      "name": "Strata",
+      "full_name": "GoatTech-42/Strata",
+      "html_url": "https://github.com/GoatTech-42/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "language": null,
+      "pushed_at": "2026-12-10T20:27:28Z",
+      "private": false,
+      "archived": false,
+      "size": 168271,
+      "fork": true
+    },
+    {
+      "name": "magicschoolai-minecraft",
+      "full_name": "GoatTech-42/magicschoolai-minecraft",
+      "html_url": "https://github.com/GoatTech-42/magicschoolai-minecraft",
+      "description": "i made minecraft with magicschool.ai",
+      "language": "HTML",
+      "pushed_at": "2026-12-09T21:21:00Z",
+      "private": false,
+      "archived": false,
+      "size": 79,
+      "fork": false
+    },
+    {
+      "name": "easyeconomy",
+      "full_name": "GoatTech-42/easyeconomy",
+      "html_url": "https://github.com/GoatTech-42/easyeconomy",
+      "description": "simple and configurable economy mod for 26.3, server side and compatible with geysermc clients",
+      "language": "Java",
+      "pushed_at": "2026-12-09T01:41:44Z",
+      "private": false,
+      "archived": false,
+      "size": 455,
+      "fork": false
+    },
+    {
+      "name": "worldvault",
+      "full_name": "GoatTech-42/worldvault",
+      "html_url": "https://github.com/GoatTech-42/worldvault",
+      "description": "storing files inside your minecraft world",
+      "language": "Java",
+      "pushed_at": "2026-12-07T05:12:31Z",
+      "private": false,
+      "archived": false,
+      "size": 109,
+      "fork": false
+    },
+    {
+      "name": "OneLauncher",
+      "full_name": "GoatTech-42/OneLauncher",
+      "html_url": "https://github.com/GoatTech-42/OneLauncher",
+      "description": "The repository for the OneClient launcher",
+      "language": null,
+      "pushed_at": "2026-12-06T23:18:40Z",
+      "private": false,
+      "archived": false,
+      "size": 31561,
+      "fork": true
+    },
+    {
+      "name": "obsidian",
+      "full_name": "GoatTech-42/obsidian",
+      "html_url": "https://github.com/GoatTech-42/obsidian",
+      "description": "cool encryption algorithm isnt that good yet tho",
+      "language": "JavaScript",
+      "pushed_at": "2026-12-06T22:18:41Z",
+      "private": false,
+      "archived": false,
+      "size": 925,
+      "fork": false
     },
     {
       "name": "traveller",
@@ -23,18 +131,6 @@
       "private": false,
       "archived": false,
       "size": 29,
-      "fork": false
-    },
-    {
-      "name": "easyeconomy",
-      "full_name": "GoatTech-42/easyeconomy",
-      "html_url": "https://github.com/GoatTech-42/easyeconomy",
-      "description": "simple and configurable economy mod for 26.3, server side and compatible with geysermc clients",
-      "language": "Java",
-      "pushed_at": "2026-11-24T17:40:29Z",
-      "private": false,
-      "archived": false,
-      "size": 322,
       "fork": false
     },
     {
@@ -50,30 +146,6 @@
       "fork": false
     },
     {
-      "name": "obsidian",
-      "full_name": "GoatTech-42/obsidian",
-      "html_url": "https://github.com/GoatTech-42/obsidian",
-      "description": "cool encryption algorithm isnt that good yet tho",
-      "language": "JavaScript",
-      "pushed_at": "2026-11-22T19:28:26Z",
-      "private": false,
-      "archived": false,
-      "size": 245,
-      "fork": false
-    },
-    {
-      "name": "worldvault",
-      "full_name": "GoatTech-42/worldvault",
-      "html_url": "https://github.com/GoatTech-42/worldvault",
-      "description": "storing files inside your minecraft world",
-      "language": "Java",
-      "pushed_at": "2026-11-19T17:50:40Z",
-      "private": false,
-      "archived": false,
-      "size": 104,
-      "fork": false
-    },
-    {
       "name": "goatbot",
       "full_name": "GoatTech-42/goatbot",
       "html_url": "https://github.com/GoatTech-42/goatbot",
@@ -86,18 +158,6 @@
       "fork": false
     },
     {
-      "name": "mc-headless",
-      "full_name": "GoatTech-42/mc-headless",
-      "html_url": "https://github.com/GoatTech-42/mc-headless",
-      "description": "used for the drcoconut smp to afk farms",
-      "language": "JavaScript",
-      "pushed_at": "2026-11-17T03:49:30Z",
-      "private": false,
-      "archived": false,
-      "size": 919,
-      "fork": false
-    },
-    {
       "name": "burrow",
       "full_name": "GoatTech-42/burrow",
       "html_url": "https://github.com/GoatTech-42/burrow",
@@ -107,30 +167,6 @@
       "private": false,
       "archived": false,
       "size": 14,
-      "fork": false
-    },
-    {
-      "name": "goatpad-v1",
-      "full_name": "GoatTech-42/goatpad-v1",
-      "html_url": "https://github.com/GoatTech-42/goatpad-v1",
-      "description": "macropad for hc blueprint",
-      "language": "Python",
-      "pushed_at": "2026-01-06T00:02:34Z",
-      "private": false,
-      "archived": false,
-      "size": 1855,
-      "fork": false
-    },
-    {
-      "name": "goatexpansion",
-      "full_name": "GoatTech-42/goatexpansion",
-      "html_url": "https://github.com/GoatTech-42/goatexpansion",
-      "description": "just jars for the mod i made awhile ago",
-      "language": null,
-      "pushed_at": "2025-08-31T01:28:55Z",
-      "private": false,
-      "archived": false,
-      "size": 4025,
       "fork": false
     },
     {
@@ -155,6 +191,30 @@
       "private": false,
       "archived": true,
       "size": 890,
+      "fork": false
+    },
+    {
+      "name": "goatpad-v1",
+      "full_name": "GoatTech-42/goatpad-v1",
+      "html_url": "https://github.com/GoatTech-42/goatpad-v1",
+      "description": "macropad for hc blueprint",
+      "language": "Python",
+      "pushed_at": "2026-01-06T00:02:34Z",
+      "private": false,
+      "archived": false,
+      "size": 1855,
+      "fork": false
+    },
+    {
+      "name": "goatexpansion",
+      "full_name": "GoatTech-42/goatexpansion",
+      "html_url": "https://github.com/GoatTech-42/goatexpansion",
+      "description": "just jars for the mod i made awhile ago",
+      "language": null,
+      "pushed_at": "2025-08-31T01:28:55Z",
+      "private": false,
+      "archived": false,
+      "size": 4025,
       "fork": false
     }
   ]
