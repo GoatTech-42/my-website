@@ -71,6 +71,14 @@ class HomepageTest(unittest.TestCase):
         latest = self.value('document.getElementById("latest").textContent')
         self.assertRegex(latest, r'\d.*ago', 'saved push time must remain usable when GitHub is unavailable')
 
+    def test_catalog_links_survive_github_failure(self):
+        self.load()
+        time.sleep(.7)
+        saved = json.loads((ROOT / 'goattech' / 'projects.json').read_text())
+        links = self.value('Array.from(document.querySelectorAll("#more .mrow"), a=>a.href)')
+        self.assertEqual(len(links), 18)
+        self.assertEqual(links, [project['html_url'] for project in saved['projects']])
+
     def test_wide_hero_uses_available_column_and_readable_lead(self):
         self.load(width=2560)
         state = self.value('({width:document.querySelector(".hero .wrap").getBoundingClientRect().width,lead:parseFloat(getComputedStyle(document.querySelector(".hero .lead")).fontSize),scroll:document.documentElement.scrollWidth})')
